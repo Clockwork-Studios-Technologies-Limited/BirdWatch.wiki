@@ -4,7 +4,7 @@ Total entries: **144** (production 108, test/support 36). Ihsan: 45, Jibril: 68,
 
 ## 1. Ihsan contributed this code: added the telemetry event type catalogue
 
-**File:** [`src/main/java/com/team/telemetry/core/event/EventType.java`](..blob/src/main/java/com/team/telemetry/core/event/EventType.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/EventType.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/event/EventType.java)
 
 ```java
 /** Every kind of telemetry event the plugin records. */
@@ -33,7 +33,7 @@ Declares the `EventType` enum, the complete vocabulary of things the plugin can 
 
 ## 2. Ihsan contributed this code: added the activity flag on event types
 
-**File:** [`src/main/java/com/team/telemetry/core/event/EventType.java`](../src/main/java/com/team/telemetry/core/event/EventType.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/EventType.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/event/EventType.java)
 
 ```java
 private final boolean activity;
@@ -54,7 +54,7 @@ Each constant carries a boolean passed to the private constructor and exposed th
 
 ## 3. Jibril contributed this code: added the immutable telemetry event record
 
-**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEvent.java`](../src/main/java/com/team/telemetry/core/event/TelemetryEvent.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEvent.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/event/TelemetryEvent.java)
 
 ```java
 /** Immutable, time-stamped telemetry record. */
@@ -78,7 +78,7 @@ Defines `TelemetryEvent` as a `final` class with four fields: a numeric id, the 
 
 ## 4. Jibril contributed this code: added event accessors and typed data lookups
 
-**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEvent.java`](../src/main/java/com/team/telemetry/core/event/TelemetryEvent.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEvent.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/event/TelemetryEvent.java)
 
 ```java
 public long getId() { return id; }
@@ -105,7 +105,7 @@ Plain getters for id, type, timestamp and data, plus convenience lookups into th
 
 ## 5. Jibril contributed this code: added background event detection
 
-**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEvent.java`](../src/main/java/com/team/telemetry/core/event/TelemetryEvent.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEvent.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/event/TelemetryEvent.java)
 
 ```java
 /** True for events BlueJ raised on its own (e.g. background compile checks), not by a user action. */
@@ -120,7 +120,7 @@ public boolean isBackground() {
 
 ## 6. Jibril contributed this code: added identity-based equality and a readable string form
 
-**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEvent.java`](../src/main/java/com/team/telemetry/core/event/TelemetryEvent.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEvent.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/event/TelemetryEvent.java)
 
 ```java
 @Override
@@ -141,7 +141,7 @@ public String toString() { return "TelemetryEvent{" + id + ", " + type + ", " + 
 
 ## 7. Gabriella contributed this code: added the sequential time-stamped event factory
 
-**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEventFactory.java`](../src/main/java/com/team/telemetry/core/event/TelemetryEventFactory.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEventFactory.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/event/TelemetryEventFactory.java)
 
 **Design pattern: Factory**
 
@@ -166,7 +166,7 @@ Implements the Factory pattern: the single place events are built. It receives a
 
 ## 8. Gabriella contributed this code: added the key/value shorthand for building event data
 
-**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEventFactory.java`](../src/main/java/com/team/telemetry/core/event/TelemetryEventFactory.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/TelemetryEventFactory.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/event/TelemetryEventFactory.java)
 
 **Design pattern: Factory**
 
@@ -195,7 +195,7 @@ public static Map<String, Object> data(Object... keyValues) {
 
 ## 9. Jibril contributed this code: added a manually advanceable test clock
 
-**File:** [`src/test/java/com/team/telemetry/support/MutableClock.java`](../src/test/java/com/team/telemetry/support/MutableClock.java)
+**File:** [`src/test/java/com/team/telemetry/support/MutableClock.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/support/MutableClock.java)
 
 ```java
 /** A clock tests can advance by hand, so every timestamp in a test is exact. */
@@ -219,7 +219,7 @@ public class MutableClock extends Clock {
 
 ## 10. Jibril contributed this code: added an exact-timestamp event builder for analyzer tests
 
-**File:** [`src/test/java/com/team/telemetry/support/Events.java`](../src/test/java/com/team/telemetry/support/Events.java)
+**File:** [`src/test/java/com/team/telemetry/support/Events.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/support/Events.java)
 
 ```java
 /** Builds events at exact timestamps for analyzer tests. */
@@ -239,7 +239,7 @@ public final class Events {
 
 ## 11. Jibril contributed this code: added unit tests for event numbering, clock stamping and data immutability
 
-**File:** [`src/test/java/com/team/telemetry/core/TelemetryEventFactoryTest.java`](../src/test/java/com/team/telemetry/core/TelemetryEventFactoryTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/TelemetryEventFactoryTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/TelemetryEventFactoryTest.java)
 
 ```java
 class TelemetryEventFactoryTest {
@@ -273,7 +273,7 @@ class TelemetryEventFactoryTest {
 
 ## 12. Jibril contributed this code: added unit tests for event data validation, typed accessors and equality
 
-**File:** [`src/test/java/com/team/telemetry/core/TelemetryEventFactoryTest.java`](../src/test/java/com/team/telemetry/core/TelemetryEventFactoryTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/TelemetryEventFactoryTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/TelemetryEventFactoryTest.java)
 
 ```java
 @Test
@@ -310,7 +310,7 @@ Covers the error and edge paths of the event model: an odd number of key/value a
 
 ## 13. Ihsan contributed this code: added the event subscriber contract
 
-**File:** [`src/main/java/com/team/telemetry/core/bus/EventSubscriber.java`](../src/main/java/com/team/telemetry/core/bus/EventSubscriber.java)
+**File:** [`src/main/java/com/team/telemetry/core/bus/EventSubscriber.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/bus/EventSubscriber.java)
 
 **Design pattern: Observer (observer interface)**
 
@@ -328,7 +328,7 @@ The observer side of the event bus: a `@FunctionalInterface` with a single `onEv
 
 ## 14. Ihsan contributed this code: added subscriber registration on the event bus
 
-**File:** [`src/main/java/com/team/telemetry/core/bus/EventBus.java`](../src/main/java/com/team/telemetry/core/bus/EventBus.java)
+**File:** [`src/main/java/com/team/telemetry/core/bus/EventBus.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/bus/EventBus.java)
 
 **Design pattern: Observer (subject: subscription management)**
 
@@ -357,7 +357,7 @@ Implements the Observer pattern so event producers do not depend on consumers. S
 
 ## 15. Ihsan contributed this code: added fault-isolated event publishing
 
-**File:** [`src/main/java/com/team/telemetry/core/bus/EventBus.java`](../src/main/java/com/team/telemetry/core/bus/EventBus.java)
+**File:** [`src/main/java/com/team/telemetry/core/bus/EventBus.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/bus/EventBus.java)
 
 **Design pattern: Observer (subject: notification)**
 
@@ -380,7 +380,7 @@ public void publish(TelemetryEvent event) {
 
 ## 16. Jibril contributed this code: added the event repository contract
 
-**File:** [`src/main/java/com/team/telemetry/core/store/EventRepository.java`](../src/main/java/com/team/telemetry/core/store/EventRepository.java)
+**File:** [`src/main/java/com/team/telemetry/core/store/EventRepository.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/store/EventRepository.java)
 
 **Design principle: Dependency Inversion (consumers depend on this interface)**
 
@@ -398,7 +398,7 @@ Declares the storage abstraction the rest of the system depends on: `add`, `find
 
 ## 17. Jibril contributed this code: added thread-safe in-memory event storage
 
-**File:** [`src/main/java/com/team/telemetry/core/store/InMemoryEventRepository.java`](../src/main/java/com/team/telemetry/core/store/InMemoryEventRepository.java)
+**File:** [`src/main/java/com/team/telemetry/core/store/InMemoryEventRepository.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/store/InMemoryEventRepository.java)
 
 **Design pattern: Observer (concrete subscriber) and Repository**
 
@@ -424,7 +424,7 @@ Stores events in an `ArrayList` guarded by `synchronized` methods, preserving in
 
 ## 18. Jibril contributed this code: added event queries and clearing
 
-**File:** [`src/main/java/com/team/telemetry/core/store/InMemoryEventRepository.java`](../src/main/java/com/team/telemetry/core/store/InMemoryEventRepository.java)
+**File:** [`src/main/java/com/team/telemetry/core/store/InMemoryEventRepository.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/store/InMemoryEventRepository.java)
 
 ```java
 @Override
@@ -454,7 +454,7 @@ public synchronized void clear() {
 
 ## 19. Jibril contributed this code: added unit tests for event bus delivery, fault isolation and unsubscribing
 
-**File:** [`src/test/java/com/team/telemetry/core/EventBusAndRepositoryTest.java`](../src/test/java/com/team/telemetry/core/EventBusAndRepositoryTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/EventBusAndRepositoryTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/EventBusAndRepositoryTest.java)
 
 ```java
 class EventBusAndRepositoryTest {
@@ -510,7 +510,7 @@ Four tests on the Observer implementation: every subscriber receives a published
 
 ## 20. Jibril contributed this code: added an integration test of event storage through the bus
 
-**File:** [`src/test/java/com/team/telemetry/core/EventBusAndRepositoryTest.java`](../src/test/java/com/team/telemetry/core/EventBusAndRepositoryTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/EventBusAndRepositoryTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/EventBusAndRepositoryTest.java)
 
 ```java
 @Test
@@ -537,7 +537,7 @@ Subscribes an `InMemoryEventRepository` to a bus, publishes three events and che
 
 ## 21. Gabriella contributed this code: added the session metadata value object
 
-**File:** [`src/main/java/com/team/telemetry/core/session/SessionMetadata.java`](../src/main/java/com/team/telemetry/core/session/SessionMetadata.java)
+**File:** [`src/main/java/com/team/telemetry/core/session/SessionMetadata.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/session/SessionMetadata.java)
 
 ```java
 /** Session-level facts that head the JSON file and PDF report. Built with the Builder pattern. */
@@ -569,7 +569,7 @@ An immutable class holding the facts that head every report: student id, project
 
 ## 22. Gabriella contributed this code: added session metadata accessors and duration calculation
 
-**File:** [`src/main/java/com/team/telemetry/core/session/SessionMetadata.java`](../src/main/java/com/team/telemetry/core/session/SessionMetadata.java)
+**File:** [`src/main/java/com/team/telemetry/core/session/SessionMetadata.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/session/SessionMetadata.java)
 
 ```java
 public String getStudentId() { return studentId; }
@@ -592,7 +592,7 @@ Getters for every field plus `getDurationSeconds()`, which returns the seconds b
 
 ## 23. Gabriella contributed this code: added the session metadata builder
 
-**File:** [`src/main/java/com/team/telemetry/core/session/SessionMetadata.java`](../src/main/java/com/team/telemetry/core/session/SessionMetadata.java)
+**File:** [`src/main/java/com/team/telemetry/core/session/SessionMetadata.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/session/SessionMetadata.java)
 
 **Design pattern: Builder**
 
@@ -627,7 +627,7 @@ Applies the Builder pattern. `SessionMetadata.builder()` returns a `Builder` who
 
 ## 24. Ihsan contributed this code: added student session tracking
 
-**File:** [`src/main/java/com/team/telemetry/core/session/SessionManager.java`](../src/main/java/com/team/telemetry/core/session/SessionManager.java)
+**File:** [`src/main/java/com/team/telemetry/core/session/SessionManager.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/session/SessionManager.java)
 
 ```java
 /** Tracks who the student is, which project is open, and when the session began. */
@@ -656,7 +656,7 @@ Tracks who the student is, which project is open and when the session began. A n
 
 ## 25. Ihsan contributed this code: added a pre-populated session metadata builder
 
-**File:** [`src/main/java/com/team/telemetry/core/session/SessionManager.java`](../src/main/java/com/team/telemetry/core/session/SessionManager.java)
+**File:** [`src/main/java/com/team/telemetry/core/session/SessionManager.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/session/SessionManager.java)
 
 ```java
 public SessionMetadata.Builder newMetadataBuilder() {
@@ -670,7 +670,7 @@ public SessionMetadata.Builder newMetadataBuilder() {
 
 ## 26. Jibril contributed this code: added unit tests for session metadata and its builder
 
-**File:** [`src/test/java/com/team/telemetry/core/SessionTest.java`](../src/test/java/com/team/telemetry/core/SessionTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/SessionTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/SessionTest.java)
 
 ```java
 class SessionTest {
@@ -713,7 +713,7 @@ Checks that the builder produces correct getters and a 3,661-second duration, th
 
 ## 27. Jibril contributed this code: added a unit test for the session manager
 
-**File:** [`src/test/java/com/team/telemetry/core/SessionTest.java`](../src/test/java/com/team/telemetry/core/SessionTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/SessionTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/SessionTest.java)
 
 ```java
 @Test
@@ -742,7 +742,7 @@ A blank student id falls back to the placeholder, the start time follows the inj
 
 ## 28. Jibril contributed this code: added the javac-style error code rule table
 
-**File:** [`src/main/java/com/team/telemetry/core/parse/CompileErrorClassifier.java`](../src/main/java/com/team/telemetry/core/parse/CompileErrorClassifier.java)
+**File:** [`src/main/java/com/team/telemetry/core/parse/CompileErrorClassifier.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/parse/CompileErrorClassifier.java)
 
 ```java
 /**
@@ -784,7 +784,7 @@ BlueJ's `CompileEvent` provides a message but no error code, so this class deriv
 
 ## 29. Jibril contributed this code: added message-based compile error classification
 
-**File:** [`src/main/java/com/team/telemetry/core/parse/CompileErrorClassifier.java`](../src/main/java/com/team/telemetry/core/parse/CompileErrorClassifier.java)
+**File:** [`src/main/java/com/team/telemetry/core/parse/CompileErrorClassifier.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/parse/CompileErrorClassifier.java)
 
 ```java
 public String classify(String message) {
@@ -807,7 +807,7 @@ public String classify(String message) {
 
 ## 30. Gabriella contributed this code: added the source-cleaning and method-declaration patterns
 
-**File:** [`src/main/java/com/team/telemetry/core/parse/SourceScanner.java`](../src/main/java/com/team/telemetry/core/parse/SourceScanner.java)
+**File:** [`src/main/java/com/team/telemetry/core/parse/SourceScanner.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/parse/SourceScanner.java)
 
 ```java
 /** Lightweight scan of Java source text for method/constructor declarations (no BlueJ needed). */
@@ -834,7 +834,7 @@ Sets up a lightweight, BlueJ-free scanner for Java method and constructor declar
 
 ## 31. Gabriella contributed this code: added method name extraction from source text
 
-**File:** [`src/main/java/com/team/telemetry/core/parse/SourceScanner.java`](../src/main/java/com/team/telemetry/core/parse/SourceScanner.java)
+**File:** [`src/main/java/com/team/telemetry/core/parse/SourceScanner.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/parse/SourceScanner.java)
 
 ```java
 public Set<String> findMethodNames(String source) {
@@ -863,7 +863,7 @@ public Set<String> findMethodNames(String source) {
 
 ## 32. Jibril contributed this code: added parameterised tests for compile error classification
 
-**File:** [`src/test/java/com/team/telemetry/core/CompileErrorClassifierTest.java`](../src/test/java/com/team/telemetry/core/CompileErrorClassifierTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/CompileErrorClassifierTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/CompileErrorClassifierTest.java)
 
 ```java
 class CompileErrorClassifierTest {
@@ -897,7 +897,7 @@ A JUnit `@ParameterizedTest` with seven message-to-code rows (cannot find symbol
 
 ## 33. Jibril contributed this code: added a scanner test for BlueJ-style method declarations
 
-**File:** [`src/test/java/com/team/telemetry/core/SourceScannerTest.java`](../src/test/java/com/team/telemetry/core/SourceScannerTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/SourceScannerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/SourceScannerTest.java)
 
 ```java
 class SourceScannerTest {
@@ -940,7 +940,7 @@ Feeds the scanner a class written in BlueJ's style (opening brace on its own lin
 
 ## 34. Jibril contributed this code: added scanner tests for comments, strings, control flow and empty input
 
-**File:** [`src/test/java/com/team/telemetry/core/SourceScannerTest.java`](../src/test/java/com/team/telemetry/core/SourceScannerTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/SourceScannerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/SourceScannerTest.java)
 
 ```java
 @Test
@@ -971,7 +971,7 @@ Method-like text inside a line comment, a block comment and a string literal mus
 
 ## 35. Ihsan contributed this code: added the recorder entry point that publishes events onto the bus
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](../src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
 
 ```java
 /**
@@ -1004,7 +1004,7 @@ The BlueJ-independent entry point for everything the plugin observes. It holds t
 
 ## 36. Ihsan contributed this code: added session and project lifecycle recording
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](../src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
 
 ```java
 // ---- session / project ----
@@ -1026,7 +1026,7 @@ public void projectClosing(String project, String packageName) {
 
 ## 37. Ihsan contributed this code: added class lifecycle recording
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](../src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
 
 ```java
 // ---- classes ----
@@ -1060,7 +1060,7 @@ public void classRemoved(String className) {
 
 ## 38. Ihsan contributed this code: added edit and method-definition recording
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](../src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
 
 ```java
 // ---- editor ----
@@ -1080,7 +1080,7 @@ public void methodDefined(String className, String methodName) {
 
 ## 39. Ihsan contributed this code: added compilation event recording
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](../src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
 
 ```java
 // ---- compilation ----
@@ -1113,7 +1113,7 @@ One method per compile event: started, error, warning, succeeded and failed. Eac
 
 ## 40. Ihsan contributed this code: added execution result recording with truncation
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](../src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
 
 ```java
 // ---- execution ----
@@ -1139,7 +1139,7 @@ public void invocationFinished(String className, String objectName, String metho
 
 ## 41. Ihsan contributed this code: added a null-safe list copy helper
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](../src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/TelemetryRecorder.java)
 
 ```java
 private static List<String> copy(List<String> list) {
@@ -1151,7 +1151,7 @@ private static List<String> copy(List<String> list) {
 
 ## 42. Jibril contributed this code: added the recorder test fixture
 
-**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](../src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
 
 ```java
 /** Verifies that values handed over by the BlueJ adapters map onto the right internal events. */
@@ -1179,7 +1179,7 @@ A `@BeforeEach` method builds a fresh repository, bus, factory (with `MutableClo
 
 ## 43. Jibril contributed this code: added recorder tests for compile events
 
-**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](../src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
 
 ```java
 @Test
@@ -1216,7 +1216,7 @@ void compileLifecycleEventsMapToTheirTypes() {
 
 ## 44. Jibril contributed this code: added recorder tests for class lifecycle inference
 
-**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](../src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
 
 ```java
 @Test
@@ -1255,7 +1255,7 @@ The first state change of an unseen class implies one `CLASS_CREATED` (and both 
 
 ## 45. Jibril contributed this code: added recorder tests for execution results and truncation
 
-**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](../src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
 
 ```java
 @Test
@@ -1293,7 +1293,7 @@ Walks through every exit-type mapping (normal, exception, terminated, unknown an
 
 ## 46. Jibril contributed this code: added a recorder test for session, project, edit and method events
 
-**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](../src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/TelemetryRecorderTest.java)
 
 ```java
 @Test
@@ -1321,7 +1321,7 @@ Records a whole short session (session start, project open, edit, method defined
 
 ## 47. Jibril contributed this code: added the edit tracker state
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](../src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
 
 ```java
 /**
@@ -1346,7 +1346,7 @@ BlueJ has no keystroke listener, so the extension polls editor text and passes s
 
 ## 48. Jibril contributed this code: added snapshot guards and baseline capture
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](../src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
 
 ```java
 /** @return true if the snapshot differed from the previous one and an EDIT was recorded. */
@@ -1368,7 +1368,7 @@ public synchronized boolean onSnapshot(String className, String text) {
 
 ## 49. Jibril contributed this code: added diff measurement and EDIT recording
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](../src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
 
 ```java
 int prefix = commonPrefix(previous, text);
@@ -1384,7 +1384,7 @@ Computes the common prefix and suffix of the old and new text; what lies between
 
 ## 50. Ihsan contributed this code: added new method detection
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](../src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
 
 ```java
 for (String method : found) {
@@ -1401,7 +1401,7 @@ Compares the methods found now with those known before the edit. Any method not 
 
 ## 51. Jibril contributed this code: added per-class tracking state removal
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](../src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
 
 ```java
 public synchronized void forget(String className) {
@@ -1416,7 +1416,7 @@ public synchronized void forget(String className) {
 
 ## 52. Jibril contributed this code: added the common prefix and suffix diff helpers
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](../src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
 
 ```java
 private static int commonPrefix(String a, String b) {
@@ -1444,7 +1444,7 @@ private static int commonSuffix(String a, String b, int prefix) {
 
 ## 53. Jibril contributed this code: added line counting
 
-**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](../src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
+**File:** [`src/main/java/com/team/telemetry/core/recorder/EditTracker.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/core/recorder/EditTracker.java)
 
 ```java
 private static int countLines(String s) {
@@ -1464,7 +1464,7 @@ private static int countLines(String s) {
 
 ## 54. Jibril contributed this code: added edit tracker tests for baseline snapshots
 
-**File:** [`src/test/java/com/team/telemetry/core/EditTrackerTest.java`](../src/test/java/com/team/telemetry/core/EditTrackerTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/EditTrackerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/EditTrackerTest.java)
 
 ```java
 class EditTrackerTest {
@@ -1501,7 +1501,7 @@ class EditTrackerTest {
 
 ## 55. Jibril contributed this code: added edit tracker tests for insertions, deletions and replacements
 
-**File:** [`src/test/java/com/team/telemetry/core/EditTrackerTest.java`](../src/test/java/com/team/telemetry/core/EditTrackerTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/EditTrackerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/EditTrackerTest.java)
 
 ```java
 @Test
@@ -1546,7 +1546,7 @@ An inserted method produces one `EDIT` with correct characters added, zero remov
 
 ## 56. Jibril contributed this code: added edit tracker tests for existing methods and state reset
 
-**File:** [`src/test/java/com/team/telemetry/core/EditTrackerTest.java`](../src/test/java/com/team/telemetry/core/EditTrackerTest.java)
+**File:** [`src/test/java/com/team/telemetry/core/EditTrackerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/core/EditTrackerTest.java)
 
 ```java
 @Test
@@ -1573,7 +1573,7 @@ A method already present in the previous text is not reported again. `forget` ma
 
 ## 57. Ihsan contributed this code: added the idle detection strategy contract
 
-**File:** [`src/main/java/com/team/telemetry/analytics/IdleDetectionStrategy.java`](../src/main/java/com/team/telemetry/analytics/IdleDetectionStrategy.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/IdleDetectionStrategy.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/IdleDetectionStrategy.java)
 
 **Design pattern: Strategy (strategy interface)**
 
@@ -1589,7 +1589,7 @@ Strategy pattern interface with one method, `isIdle(Duration gap)`, deciding whe
 
 ## 58. Ihsan contributed this code: added idle threshold validation
 
-**File:** [`src/main/java/com/team/telemetry/analytics/ThresholdIdleStrategy.java`](../src/main/java/com/team/telemetry/analytics/ThresholdIdleStrategy.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/ThresholdIdleStrategy.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/ThresholdIdleStrategy.java)
 
 **Design pattern: Strategy (concrete strategy)**
 
@@ -1612,7 +1612,7 @@ Defines `ThresholdIdleStrategy`, which stores a `Duration` threshold. The constr
 
 ## 59. Ihsan contributed this code: added the threshold idle rule
 
-**File:** [`src/main/java/com/team/telemetry/analytics/ThresholdIdleStrategy.java`](../src/main/java/com/team/telemetry/analytics/ThresholdIdleStrategy.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/ThresholdIdleStrategy.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/ThresholdIdleStrategy.java)
 
 **Design pattern: Strategy (concrete strategy)**
 
@@ -1629,7 +1629,7 @@ A gap is idle when it is strictly longer than the threshold (`gap.compareTo(thre
 
 ## 60. Jibril contributed this code: added the activity summary record and derived ratios
 
-**File:** [`src/main/java/com/team/telemetry/analytics/ActivitySummary.java`](../src/main/java/com/team/telemetry/analytics/ActivitySummary.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/ActivitySummary.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/ActivitySummary.java)
 
 ```java
 public record ActivitySummary(long activeMillis, long idleMillis, int editCount, long charsAdded,
@@ -1648,7 +1648,7 @@ An immutable record with active and idle milliseconds, edit count, characters ad
 
 ## 61. Jibril contributed this code: added the activity analyzer with an injectable idle strategy
 
-**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
 
 **Design pattern: Strategy (context that receives an `IdleDetectionStrategy`)**
 
@@ -1669,7 +1669,7 @@ Splits a session into active and idle time. The class receives an `IdleDetection
 
 ## 62. Jibril contributed this code: added session timeline point collection
 
-**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
 
 ```java
 public ActivitySummary analyze(List<TelemetryEvent> events, Instant sessionStart, Instant sessionEnd) {
@@ -1692,7 +1692,7 @@ public ActivitySummary analyze(List<TelemetryEvent> events, Instant sessionStart
 
 ## 63. Jibril contributed this code: added active versus idle gap classification
 
-**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
 
 ```java
 long active = 0;
@@ -1713,7 +1713,7 @@ Walks consecutive pairs of points, computes the gap between them and asks the st
 
 ## 64. Jibril contributed this code: added edit volume totals
 
-**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
 
 ```java
 int edits = 0;
@@ -1734,7 +1734,7 @@ Loops over all events and, for each `EDIT`, increments the edit count and sums `
 
 ## 65. Jibril contributed this code: added typing cadence and edit rate calculation
 
-**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/ActivityAnalyzer.java)
 
 ```java
 double activeMinutes = active / 60_000.0;
@@ -1749,7 +1749,7 @@ Converts active time to minutes, computes characters added per active minute and
 
 ## 66. Jibril contributed this code: added an activity analyzer test for exact active and idle sums
 
-**File:** [`src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java`](../src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java)
+**File:** [`src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java)
 
 ```java
 class ActivityAnalyzerTest {
@@ -1784,7 +1784,7 @@ Three edits at 10 s, 20 s and 100 s in a 110 s session with a 30 s threshold giv
 
 ## 67. Jibril contributed this code: added activity analyzer boundary and degenerate session tests
 
-**File:** [`src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java`](../src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java)
+**File:** [`src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java)
 
 ```java
 @Test
@@ -1824,7 +1824,7 @@ A gap exactly equal to the threshold is still active (idle means strictly greate
 
 ## 68. Jibril contributed this code: added activity analyzer filtering tests
 
-**File:** [`src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java`](../src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java)
+**File:** [`src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java)
 
 ```java
 @Test
@@ -1855,7 +1855,7 @@ Background compiles and non-activity events (`CLASS_STATE_CHANGED`, `METHOD_DEFI
 
 ## 69. Jibril contributed this code: added a threshold validation test
 
-**File:** [`src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java`](../src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java)
+**File:** [`src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/analytics/ActivityAnalyzerTest.java)
 
 ```java
 @Test
@@ -1872,7 +1872,7 @@ Constructing a `ThresholdIdleStrategy` with zero, a negative duration or null th
 
 ## 70. Gabriella contributed this code: added the compilation summary record
 
-**File:** [`src/main/java/com/team/telemetry/analytics/CompilationSummary.java`](../src/main/java/com/team/telemetry/analytics/CompilationSummary.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/CompilationSummary.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/CompilationSummary.java)
 
 ```java
 /** attempts = finished user-triggered compilations (succeeded + failed). */
@@ -1886,7 +1886,7 @@ An immutable record with attempts, succeeded, failed, warnings, error count, an 
 
 ## 71. Gabriella contributed this code: added compile outcome counting
 
-**File:** [`src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java)
 
 ```java
 /** Aggregates compile outcomes and error frequencies. BlueJ's own background checks are ignored. */
@@ -1923,7 +1923,7 @@ Scans events, skipping background ones, and counts successes, failures, warnings
 
 ## 72. Gabriella contributed this code: added error frequency ranking
 
-**File:** [`src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java)
 
 ```java
 Map<String, Integer> sorted = new LinkedHashMap<>();
@@ -1938,7 +1938,7 @@ Sorts the error-code counts by count descending, then by code alphabetically, an
 
 ## 73. Gabriella contributed this code: added compilation success metrics
 
-**File:** [`src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/CompilationAnalyzer.java)
 
 ```java
 int attempts = succeeded + failed;
@@ -1953,7 +1953,7 @@ Defines attempts as succeeded plus failed, then computes the success rate and er
 
 ## 74. Jibril contributed this code: added a compilation analyzer test for counts, rates and error ranking
 
-**File:** [`src/test/java/com/team/telemetry/analytics/CompilationAnalyzerTest.java`](../src/test/java/com/team/telemetry/analytics/CompilationAnalyzerTest.java)
+**File:** [`src/test/java/com/team/telemetry/analytics/CompilationAnalyzerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/analytics/CompilationAnalyzerTest.java)
 
 ```java
 class CompilationAnalyzerTest {
@@ -1996,7 +1996,7 @@ A mixed history (three errors, one warning, one failure, two successes) plus Blu
 
 ## 75. Jibril contributed this code: added compilation analyzer edge-case tests
 
-**File:** [`src/test/java/com/team/telemetry/analytics/CompilationAnalyzerTest.java`](../src/test/java/com/team/telemetry/analytics/CompilationAnalyzerTest.java)
+**File:** [`src/test/java/com/team/telemetry/analytics/CompilationAnalyzerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/analytics/CompilationAnalyzerTest.java)
 
 ```java
 @Test
@@ -2037,7 +2037,7 @@ No compilations give zero rates (not NaN) and an empty frequency map; equal coun
 
 ## 76. Ihsan contributed this code: added the timeline entry record
 
-**File:** [`src/main/java/com/team/telemetry/analytics/TimelineEntry.java`](../src/main/java/com/team/telemetry/analytics/TimelineEntry.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/TimelineEntry.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/TimelineEntry.java)
 
 ```java
 public record TimelineEntry(Instant timestamp, long offsetSeconds, EventType type, String className,
@@ -2049,7 +2049,7 @@ An immutable record with timestamp, offset in seconds from session start, event 
 
 ## 77. Jibril contributed this code: added the class and method progression timeline
 
-**File:** [`src/main/java/com/team/telemetry/analytics/TimelineAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/TimelineAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/TimelineAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/TimelineAnalyzer.java)
 
 ```java
 /** Builds the progression of class creations and method definitions, ordered by time. */
@@ -2075,7 +2075,7 @@ Builds the progression of the student's work. It scans events for `CLASS_CREATED
 
 ## 78. Jibril contributed this code: added timeline offset calculation
 
-**File:** [`src/main/java/com/team/telemetry/analytics/TimelineAnalyzer.java`](../src/main/java/com/team/telemetry/analytics/TimelineAnalyzer.java)
+**File:** [`src/main/java/com/team/telemetry/analytics/TimelineAnalyzer.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/analytics/TimelineAnalyzer.java)
 
 ```java
 private static TimelineEntry entry(TelemetryEvent e, Instant start, String className, String methodName) {
@@ -2090,7 +2090,7 @@ The `entry` helper computes how many seconds after the session start the event h
 
 ## 79. Jibril contributed this code: added timeline analyzer tests
 
-**File:** [`src/test/java/com/team/telemetry/analytics/TimelineAnalyzerTest.java`](../src/test/java/com/team/telemetry/analytics/TimelineAnalyzerTest.java)
+**File:** [`src/test/java/com/team/telemetry/analytics/TimelineAnalyzerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/analytics/TimelineAnalyzerTest.java)
 
 ```java
 class TimelineAnalyzerTest {
@@ -2134,7 +2134,7 @@ Class creations and method definitions come back in time order with correct offs
 
 ## 80. Ihsan contributed this code: added duration formatting
 
-**File:** [`src/main/java/com/team/telemetry/export/DurationFormatter.java`](../src/main/java/com/team/telemetry/export/DurationFormatter.java)
+**File:** [`src/main/java/com/team/telemetry/export/DurationFormatter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/DurationFormatter.java)
 
 ```java
 public final class DurationFormatter {
@@ -2157,7 +2157,7 @@ A utility class (private constructor) whose `format` turns milliseconds into `H:
 
 ## 81. Ihsan contributed this code: added the report data transfer object
 
-**File:** [`src/main/java/com/team/telemetry/export/ReportData.java`](../src/main/java/com/team/telemetry/export/ReportData.java)
+**File:** [`src/main/java/com/team/telemetry/export/ReportData.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/ReportData.java)
 
 ```java
 /** Everything the exporters need: a DTO assembled once, consumed by both JSON and PDF. */
@@ -2187,7 +2187,7 @@ An immutable object holding everything the exporters need: session metadata, raw
 
 ## 82. Ihsan contributed this code: added the report data builder
 
-**File:** [`src/main/java/com/team/telemetry/export/ReportData.java`](../src/main/java/com/team/telemetry/export/ReportData.java)
+**File:** [`src/main/java/com/team/telemetry/export/ReportData.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/ReportData.java)
 
 **Design pattern: Builder**
 
@@ -2216,7 +2216,7 @@ public static final class Builder {
 
 ## 83. Jibril contributed this code: added the report assembler wiring
 
-**File:** [`src/main/java/com/team/telemetry/export/ReportDataAssembler.java`](../src/main/java/com/team/telemetry/export/ReportDataAssembler.java)
+**File:** [`src/main/java/com/team/telemetry/export/ReportDataAssembler.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/ReportDataAssembler.java)
 
 ```java
 /** Runs all analyzers over the repository and packages the result for the exporters. */
@@ -2244,7 +2244,7 @@ Holds the repository, session manager, the three analyzers and the clock, all pa
 
 ## 84. Jibril contributed this code: added session metadata assembly
 
-**File:** [`src/main/java/com/team/telemetry/export/ReportDataAssembler.java`](../src/main/java/com/team/telemetry/export/ReportDataAssembler.java)
+**File:** [`src/main/java/com/team/telemetry/export/ReportDataAssembler.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/ReportDataAssembler.java)
 
 ```java
 public ReportData assemble() {
@@ -2268,7 +2268,7 @@ public ReportData assemble() {
 
 ## 85. Jibril contributed this code: added final report assembly
 
-**File:** [`src/main/java/com/team/telemetry/export/ReportDataAssembler.java`](../src/main/java/com/team/telemetry/export/ReportDataAssembler.java)
+**File:** [`src/main/java/com/team/telemetry/export/ReportDataAssembler.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/ReportDataAssembler.java)
 
 ```java
 return ReportData.builder()
@@ -2286,7 +2286,7 @@ Builds the `ReportData` from the metadata, the events, the activity analysis ove
 
 ## 86. Jibril contributed this code: added the exporter strategy interface
 
-**File:** [`src/main/java/com/team/telemetry/export/Exporter.java`](../src/main/java/com/team/telemetry/export/Exporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/Exporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/Exporter.java)
 
 **Design pattern: Strategy (strategy interface)**
 
@@ -2302,7 +2302,7 @@ Strategy pattern interface for interchangeable output formats: `fileExtension()`
 
 ## 87. Gabriella contributed this code: added JSON file export
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonExporter.java`](../src/main/java/com/team/telemetry/export/JsonExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonExporter.java)
 
 **Design pattern: Strategy (concrete strategy)**
 
@@ -2334,7 +2334,7 @@ Implements `Exporter` for JSON with extension `json`. `export` creates the paren
 
 ## 88. Ihsan contributed this code: added the JSON serialiser configuration
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](../src/main/java/com/team/telemetry/export/JsonSerialiser.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonSerialiser.java)
 
 ```java
 /** Pure translation of ReportData into the documented JSON schema (no file I/O). */
@@ -2354,7 +2354,7 @@ A pure translator from `ReportData` to JSON with no file I/O. It defines `SCHEMA
 
 ## 89. Ihsan contributed this code: added the JSON root, session and summary sections
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](../src/main/java/com/team/telemetry/export/JsonSerialiser.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonSerialiser.java)
 
 ```java
 public JsonObject toJson(ReportData data) {
@@ -2374,7 +2374,7 @@ public JsonObject toJson(ReportData data) {
 
 ## 90. Ihsan contributed this code: added the JSON timeline section
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](../src/main/java/com/team/telemetry/export/JsonSerialiser.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonSerialiser.java)
 
 ```java
 JsonArray timeline = new JsonArray();
@@ -2396,7 +2396,7 @@ Writes the `timeline` array with timestamp, offset seconds, event type name, cla
 
 ## 91. Ihsan contributed this code: added the JSON raw events section
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](../src/main/java/com/team/telemetry/export/JsonSerialiser.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonSerialiser.java)
 
 ```java
 JsonArray events = new JsonArray();
@@ -2418,7 +2418,7 @@ Writes the `events` array with each event's id, type name, timestamp and data ma
 
 ## 92. Ihsan contributed this code: added the session JSON mapping
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](../src/main/java/com/team/telemetry/export/JsonSerialiser.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonSerialiser.java)
 
 ```java
 private static JsonObject session(SessionMetadata s) {
@@ -2442,7 +2442,7 @@ Converts `SessionMetadata` into JSON: student id, project, start and end times, 
 
 ## 93. Ihsan contributed this code: added the activity JSON mapping
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](../src/main/java/com/team/telemetry/export/JsonSerialiser.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonSerialiser.java)
 
 ```java
 private static JsonObject activity(ActivitySummary a) {
@@ -2465,7 +2465,7 @@ Converts `ActivitySummary` into JSON: active and idle seconds (from milliseconds
 
 ## 94. Ihsan contributed this code: added the compilation JSON mapping
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](../src/main/java/com/team/telemetry/export/JsonSerialiser.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonSerialiser.java)
 
 ```java
 private JsonObject compilation(CompilationSummary c) {
@@ -2489,7 +2489,7 @@ Converts `CompilationSummary` into JSON: attempts, succeeded, failed, warnings, 
 
 ## 95. Ihsan contributed this code: added two-decimal rounding
 
-**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](../src/main/java/com/team/telemetry/export/JsonSerialiser.java)
+**File:** [`src/main/java/com/team/telemetry/export/JsonSerialiser.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/JsonSerialiser.java)
 
 ```java
 private static double round(double v) {
@@ -2501,7 +2501,7 @@ private static double round(double v) {
 
 ## 96. Gabriella contributed this code: added the PDF styling constants and fonts
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 /** Renders the end-of-session PDF: session summary, active vs idle time, compile errors, timeline. */
@@ -2522,7 +2522,7 @@ Defines the report's look using OpenPDF: the maximum timeline rows (100), colour
 
 ## 97. Gabriella contributed this code: added PDF file export
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 **Design pattern: Strategy (concrete strategy)**
 
@@ -2548,7 +2548,7 @@ Implements `Exporter` for PDF (extension `pdf`). `export` creates the parent dir
 
 ## 98. Gabriella contributed this code: added PDF document assembly
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 public void write(ReportData data, OutputStream out) throws IOException {
@@ -2578,7 +2578,7 @@ public void write(ReportData data, OutputStream out) throws IOException {
 
 ## 99. Gabriella contributed this code: added the PDF session summary section
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 private void addSession(Document doc, SessionMetadata s) throws DocumentException {
@@ -2600,7 +2600,7 @@ Adds the "Session" heading and a two-column table with student id, project (or `
 
 ## 100. Gabriella contributed this code: added the PDF active and idle statistics table
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 private void addActivity(Document doc, ActivitySummary a) throws DocumentException {
@@ -2620,7 +2620,7 @@ Adds the "Active vs idle time" heading and a table with active time, idle time, 
 
 ## 101. Gabriella contributed this code: added the PDF active versus idle bar
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
     if (a.totalMillis() > 0) {
@@ -2640,7 +2640,7 @@ If any time was recorded, prints a green-versus-grey legend and a single-cell ta
 
 ## 102. Gabriella contributed this code: added the PDF compilation summary table
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 private void addCompilation(Document doc, CompilationSummary c) throws DocumentException {
@@ -2658,7 +2658,7 @@ Adds the "Compilation" heading and a table with attempts, succeeded/failed, succ
 
 ## 103. Gabriella contributed this code: added the PDF compilation error frequency table
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
     doc.add(new Paragraph("Compilation error frequency", h2Font));
@@ -2687,7 +2687,7 @@ Adds the "Compilation error frequency" section. With no errors it prints a messa
 
 ## 104. Gabriella contributed this code: added the PDF class and method progression table
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 private void addTimeline(Document doc, List<TimelineEntry> timeline) throws DocumentException {
@@ -2723,7 +2723,7 @@ Adds the progression section with columns for offset, event, class and method. E
 
 ## 105. Gabriella contributed this code: added PDF layout helpers for spacing, tables and label rows
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 // ---- helpers ----
@@ -2749,7 +2749,7 @@ private void row(PdfPTable t, String label, String value) {
 
 ## 106. Gabriella contributed this code: added PDF header and text cell helpers
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 private PdfPCell headerCell(String text) {
@@ -2769,7 +2769,7 @@ private static PdfPCell cell(String text, Font font) {
 
 ## 107. Gabriella contributed this code: added the PDF proportional bar
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 /** A horizontal bar built from a nested two-cell table, so no low-level drawing is needed. */
@@ -2800,7 +2800,7 @@ private static PdfPCell barCell(double fraction, Color fill, Color rest) {
 
 ## 108. Gabriella contributed this code: added the solid colour bar segment
 
-**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](../src/main/java/com/team/telemetry/export/PdfExporter.java)
+**File:** [`src/main/java/com/team/telemetry/export/PdfExporter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/export/PdfExporter.java)
 
 ```java
 private static PdfPCell solid(Color color) {
@@ -2818,7 +2818,7 @@ private static PdfPCell solid(Color color) {
 
 ## 109. Ihsan contributed this code: added the telemetry service facade wiring
 
-**File:** [`src/main/java/com/team/telemetry/TelemetryService.java`](../src/main/java/com/team/telemetry/TelemetryService.java)
+**File:** [`src/main/java/com/team/telemetry/TelemetryService.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/TelemetryService.java)
 
 **Design pattern: Facade**
 
@@ -2858,7 +2858,7 @@ Implements the Facade pattern. The constructor builds the whole BlueJ-independen
 
 ## 110. Ihsan contributed this code: added session start and idempotent end control
 
-**File:** [`src/main/java/com/team/telemetry/TelemetryService.java`](../src/main/java/com/team/telemetry/TelemetryService.java)
+**File:** [`src/main/java/com/team/telemetry/TelemetryService.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/TelemetryService.java)
 
 ```java
 public void start() {
@@ -2880,7 +2880,7 @@ public synchronized void end() {
 
 ## 111. Ihsan contributed this code: added facade accessors
 
-**File:** [`src/main/java/com/team/telemetry/TelemetryService.java`](../src/main/java/com/team/telemetry/TelemetryService.java)
+**File:** [`src/main/java/com/team/telemetry/TelemetryService.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/TelemetryService.java)
 
 ```java
 public TelemetryRecorder recorder() { return recorder; }
@@ -2895,7 +2895,7 @@ Exposes the recorder and edit tracker to the BlueJ adapters, forwards the projec
 
 ## 112. Ihsan contributed this code: added combined JSON and PDF export
 
-**File:** [`src/main/java/com/team/telemetry/TelemetryService.java`](../src/main/java/com/team/telemetry/TelemetryService.java)
+**File:** [`src/main/java/com/team/telemetry/TelemetryService.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/TelemetryService.java)
 
 **Design pattern: Facade**
 
@@ -2918,7 +2918,7 @@ public ExportResult export(Path directory) throws IOException {
 
 ## 113. Jibril contributed this code: added a realistic session fixture for exporter tests
 
-**File:** [`src/test/java/com/team/telemetry/export/ExportTestData.java`](../src/test/java/com/team/telemetry/export/ExportTestData.java)
+**File:** [`src/test/java/com/team/telemetry/export/ExportTestData.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/export/ExportTestData.java)
 
 ```java
 /** Builds a realistic session through the public pipeline for exporter tests. */
@@ -2957,7 +2957,7 @@ final class ExportTestData {
 
 ## 114. Jibril contributed this code: added an end-to-end export test through the facade
 
-**File:** [`src/test/java/com/team/telemetry/TelemetryServiceTest.java`](../src/test/java/com/team/telemetry/TelemetryServiceTest.java)
+**File:** [`src/test/java/com/team/telemetry/TelemetryServiceTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/TelemetryServiceTest.java)
 
 ```java
 /** End-to-end through the facade with no BlueJ: record -> aggregate -> export JSON + PDF. */
@@ -2989,7 +2989,7 @@ Records a compile, advances the clock 12 seconds and calls `export` into a tempo
 
 ## 115. Jibril contributed this code: added facade tests for idempotent end and edit reporting
 
-**File:** [`src/test/java/com/team/telemetry/TelemetryServiceTest.java`](../src/test/java/com/team/telemetry/TelemetryServiceTest.java)
+**File:** [`src/test/java/com/team/telemetry/TelemetryServiceTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/TelemetryServiceTest.java)
 
 ```java
 @Test
@@ -3023,7 +3023,7 @@ Calling `end()` twice records only one `SESSION_ENDED`; edits made through `edit
 
 ## 116. Jibril contributed this code: added report assembler tests
 
-**File:** [`src/test/java/com/team/telemetry/export/ReportDataAssemblerTest.java`](../src/test/java/com/team/telemetry/export/ReportDataAssemblerTest.java)
+**File:** [`src/test/java/com/team/telemetry/export/ReportDataAssemblerTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/export/ReportDataAssemblerTest.java)
 
 ```java
 class ReportDataAssemblerTest {
@@ -3070,7 +3070,7 @@ Assembles the 90-second fixture and checks the session metadata, the exact activ
 
 ## 117. Jibril contributed this code: added a JSON schema conformance test
 
-**File:** [`src/test/java/com/team/telemetry/export/JsonSerialiserTest.java`](../src/test/java/com/team/telemetry/export/JsonSerialiserTest.java)
+**File:** [`src/test/java/com/team/telemetry/export/JsonSerialiserTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/export/JsonSerialiserTest.java)
 
 ```java
 class JsonSerialiserTest {
@@ -3121,7 +3121,7 @@ Parses the serialised report and asserts the documented schema: `schemaVersion`,
 
 ## 118. Jibril contributed this code: added a JSON event integrity test
 
-**File:** [`src/test/java/com/team/telemetry/export/JsonSerialiserTest.java`](../src/test/java/com/team/telemetry/export/JsonSerialiserTest.java)
+**File:** [`src/test/java/com/team/telemetry/export/JsonSerialiserTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/export/JsonSerialiserTest.java)
 
 ```java
 @Test
@@ -3144,7 +3144,7 @@ Every event in the JSON has a parseable ISO-8601 timestamp and ids strictly incr
 
 ## 119. Jibril contributed this code: added a JSON file export test
 
-**File:** [`src/test/java/com/team/telemetry/export/JsonSerialiserTest.java`](../src/test/java/com/team/telemetry/export/JsonSerialiserTest.java)
+**File:** [`src/test/java/com/team/telemetry/export/JsonSerialiserTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/export/JsonSerialiserTest.java)
 
 ```java
 @Test
@@ -3167,7 +3167,7 @@ Exports to a path inside a directory that does not exist yet, confirms the exten
 
 ## 120. Jibril contributed this code: added PDF rendering tests for populated and empty sessions
 
-**File:** [`src/test/java/com/team/telemetry/export/PdfExporterTest.java`](../src/test/java/com/team/telemetry/export/PdfExporterTest.java)
+**File:** [`src/test/java/com/team/telemetry/export/PdfExporterTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/export/PdfExporterTest.java)
 
 ```java
 class PdfExporterTest {
@@ -3205,7 +3205,7 @@ A helper treats output as a PDF if it starts with `%PDF-` and is over 500 bytes.
 
 ## 121. Jibril contributed this code: added PDF tests for timeline truncation and file export
 
-**File:** [`src/test/java/com/team/telemetry/export/PdfExporterTest.java`](../src/test/java/com/team/telemetry/export/PdfExporterTest.java)
+**File:** [`src/test/java/com/team/telemetry/export/PdfExporterTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/export/PdfExporterTest.java)
 
 ```java
 @Test
@@ -3242,7 +3242,7 @@ Creates `MAX_TIMELINE_ROWS + 20` classes and checks a valid PDF is still produce
 
 ## 122. Jibril contributed this code: added a duration formatter test
 
-**File:** [`src/test/java/com/team/telemetry/export/PdfExporterTest.java`](../src/test/java/com/team/telemetry/export/PdfExporterTest.java)
+**File:** [`src/test/java/com/team/telemetry/export/PdfExporterTest.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/test/java/com/team/telemetry/export/PdfExporterTest.java)
 
 ```java
 @Test
@@ -3259,7 +3259,7 @@ void durationFormatterFormatsHoursMinutesSeconds() {
 
 ## 123. Jibril contributed this code: added open package tracking
 
-**File:** [`src/main/java/com/team/telemetry/bluej/OpenPackageRegistry.java`](../src/main/java/com/team/telemetry/bluej/OpenPackageRegistry.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/OpenPackageRegistry.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/OpenPackageRegistry.java)
 
 ```java
 /** Remembers which BlueJ packages are open so the editor poller knows where to look. */
@@ -3277,7 +3277,7 @@ A thread-safe set of open BlueJ packages with `add`, `remove`, `isEmpty` and `sn
 
 ## 124. Gabriella contributed this code: added compile adapter setup and file name extraction
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJCompileAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJCompileAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJCompileAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJCompileAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3306,7 +3306,7 @@ Adapter pattern: implements BlueJ's `CompileListener` and forwards to `Telemetry
 
 ## 125. Gabriella contributed this code: added compile event translation
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJCompileAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJCompileAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJCompileAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJCompileAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3341,7 +3341,7 @@ Each callback (started, error, warning, succeeded, failed) calls the matching re
 
 ## 126. Ihsan contributed this code: added class adapter setup and class state change translation
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3369,7 +3369,7 @@ Adapter pattern: implements BlueJ's `ClassListener`. `classStateChanged` passes 
 
 ## 127. Ihsan contributed this code: added class rename translation
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3390,7 +3390,7 @@ On a rename it clears the edit tracker's state for the old name and records the 
 
 ## 128. Ihsan contributed this code: added class removal translation
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJClassAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3411,7 +3411,7 @@ On removal it clears the edit tracker's state for the class and records `CLASS_R
 
 ## 129. Jibril contributed this code: added method invocation result translation
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJInvocationAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJInvocationAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJInvocationAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJInvocationAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3443,7 +3443,7 @@ Adapter pattern: implements `InvocationFinishedListener`. It reads the class, ob
 
 ## 130. Jibril contributed this code: added package adapter setup
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3467,7 +3467,7 @@ Adapter pattern: implements `PackageListener`. It holds the service, the open-pa
 
 ## 131. Jibril contributed this code: added project open handling
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3495,7 +3495,7 @@ When a package opens, it records the project name on the service, records `PROJE
 
 ## 132. Jibril contributed this code: added project close handling and last-package export trigger
 
-**File:** [`src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java`](../src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/BlueJPackageAdapter.java)
 
 **Design pattern: Adapter**
 
@@ -3519,7 +3519,7 @@ When a package is closing, it records `PROJECT_CLOSED` and removes the package f
 
 ## 133. Gabriella contributed this code: added the editor poller setup
 
-**File:** [`src/main/java/com/team/telemetry/bluej/EditorPoller.java`](../src/main/java/com/team/telemetry/bluej/EditorPoller.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/EditorPoller.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/EditorPoller.java)
 
 ```java
 /**
@@ -3550,7 +3550,7 @@ Because the extensions API has no document listener, this class polls open edito
 
 ## 134. Gabriella contributed this code: added poller start and stop
 
-**File:** [`src/main/java/com/team/telemetry/bluej/EditorPoller.java`](../src/main/java/com/team/telemetry/bluej/EditorPoller.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/EditorPoller.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/EditorPoller.java)
 
 ```java
 public void start() {
@@ -3566,7 +3566,7 @@ public void stop() {
 
 ## 135. Gabriella contributed this code: added the editor polling pass
 
-**File:** [`src/main/java/com/team/telemetry/bluej/EditorPoller.java`](../src/main/java/com/team/telemetry/bluej/EditorPoller.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/EditorPoller.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/EditorPoller.java)
 
 ```java
 void pollOnce() {
@@ -3592,7 +3592,7 @@ void pollOnce() {
 
 ## 136. Gabriella contributed this code: added editor text reading
 
-**File:** [`src/main/java/com/team/telemetry/bluej/EditorPoller.java`](../src/main/java/com/team/telemetry/bluej/EditorPoller.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/EditorPoller.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/EditorPoller.java)
 
 ```java
 private static String readText(JavaEditor editor) {
@@ -3605,7 +3605,7 @@ private static String readText(JavaEditor editor) {
 
 ## 137. Ihsan contributed this code: added the Export BirdWatch Report menu item
 
-**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryMenu.java`](../src/main/java/com/team/telemetry/bluej/TelemetryMenu.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryMenu.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/TelemetryMenu.java)
 
 ```java
 /** Adds Tools > "Export BirdWatch Report". A fresh MenuItem is returned on every call (JavaFX requirement). */
@@ -3629,7 +3629,7 @@ Extends BlueJ's `MenuGenerator` to add Tools > "Export BirdWatch Report". A fres
 
 ## 138. Ihsan contributed this code: added the extension entry point and background export executor
 
-**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](../src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
 
 ```java
 /**
@@ -3655,7 +3655,7 @@ The class named in the jar manifest and the only one that wires BlueJ to the tel
 
 ## 139. Ihsan contributed this code: added extension startup configuration and service creation
 
-**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](../src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
 
 ```java
 @Override
@@ -3673,7 +3673,7 @@ public void startup(BlueJ bluej) {
 
 ## 140. Ihsan contributed this code: added listener registration and editor polling start
 
-**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](../src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
 
 ```java
     OpenPackageRegistry registry = new OpenPackageRegistry();
@@ -3692,7 +3692,7 @@ Registers the package, class, compile and invocation adapters with BlueJ and ins
 
 ## 141. Ihsan contributed this code: added background report export
 
-**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](../src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
 
 ```java
 /** Exports on a background thread so BlueJ's JavaFX thread is never blocked. */
@@ -3715,7 +3715,7 @@ private void exportAsync(boolean notifyUser) {
 
 ## 142. Ihsan contributed this code: added shutdown and final export
 
-**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](../src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
 
 ```java
 @Override
@@ -3739,7 +3739,7 @@ public void terminate() {
 
 ## 143. Ihsan contributed this code: added extension compatibility and descriptive metadata
 
-**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](../src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
 
 ```java
 @Override
@@ -3766,7 +3766,7 @@ public URL getURL() { return null; }
 
 ## 144. Ihsan contributed this code: added safe numeric property parsing
 
-**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](../src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
+**File:** [`src/main/java/com/team/telemetry/bluej/TelemetryExtension.java`](https://github.com/Clockwork-Studios-Technologies-Limited/BirdWatch/blob/main/src/main/java/com/team/telemetry/bluej/TelemetryExtension.java)
 
 ```java
 private static long parseLong(String s, long fallback) {
