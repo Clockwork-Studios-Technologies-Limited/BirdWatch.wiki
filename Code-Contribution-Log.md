@@ -1,7 +1,5 @@
 # Code Contribution Log
 
-The entries below document production code and its tests in `src/main` and `src/test`. Their numbers are documentation indexes, not numbers present in Java comments. They follow the natural order of development: each unit is built, then its tests are written, then the next unit (event model, event bus and storage, session, parsing, recording, analytics, export, facade, then the BlueJ adapters). File links point to the source files; line-number anchors are intentionally omitted so links remain valid when comments change. Design-pattern entries are tagged, and every production entry lists the tests that exercise it.
-
 Total entries: **144** (production 108, test/support 36). Ihsan: 45, Jibril: 68, Gabriella: 31.
 
 ## 1. Ihsan contributed this code: added the telemetry event type catalogue
