@@ -1,10 +1,5 @@
 # BirdWatch
 
-**COMP 3607 Object Oriented Programming II, 2026/2027 Semester 1, The University of the West Indies, St. Augustine**
-
-The source contribution records attribute work to Ihsan, Jibril, and Gabriella.
-Student IDs and the assigned scope area are not included in this repository.
-
 ## Contribution overview
 
 | Contributor | Production entries | Test/support entries | Total |
@@ -13,17 +8,11 @@ Student IDs and the assigned scope area are not included in this repository.
 | Jibril | 32 | 36 | 68 |
 | Gabriella | 31 | 0 | 31 |
 
-The [Code Contribution Log](Code-Contribution-Log) contains 144 indexed entries: 108 production and 36 test/support entries. These indexes are documentation numbering; the Java attribution comments themselves are unnumbered.
-
 ### Where each contributor contributed
 
 - **Ihsan:** `EventType`, `EventSubscriber`, `EventBus`, `SessionManager`, `TelemetryRecorder`, `EditTracker`, `IdleDetectionStrategy`, `ThresholdIdleStrategy`, `TimelineEntry`, `DurationFormatter`, `ReportData`, `JsonSerialiser`, `TelemetryService`, `BlueJClassAdapter`, `TelemetryMenu`, `TelemetryExtension`
 - **Jibril:** `TelemetryEvent`, `EventRepository`, `InMemoryEventRepository`, `CompileErrorClassifier`, `EditTracker`, `ActivitySummary`, `ActivityAnalyzer`, `TimelineAnalyzer`, `ReportDataAssembler`, `Exporter`, `OpenPackageRegistry`, `BlueJInvocationAdapter`, `BlueJPackageAdapter`, plus all test/support entries (see the log)
 - **Gabriella:** `TelemetryEventFactory`, `SessionMetadata`, `SourceScanner`, `CompilationSummary`, `CompilationAnalyzer`, `JsonExporter`, `PdfExporter`, `BlueJCompileAdapter`, `EditorPoller`
-
-## Project purpose
-
-Instructors cannot see *how* a student arrived at a submission, only the final code. This project is a **BlueJ 5 extension** that records what a student does while working (project and class lifecycle, editing, compiling and running code) and, when the session ends, writes two files: a time-stamped **JSON** file for machines and a **PDF** report for people. The report shows active versus idle time, compilation-error frequency and a class/method progression timeline, so a marker can judge effort and difficulty as well as correctness.
 
 ## Scope objectives
 
