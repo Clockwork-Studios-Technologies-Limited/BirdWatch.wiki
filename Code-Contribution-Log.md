@@ -4,7 +4,7 @@ Total entries: **144** (production 108, test/support 36). Ihsan: 45, Jibril: 68,
 
 ## 1. Ihsan contributed this code: added the telemetry event type catalogue
 
-**File:** [`src/main/java/com/team/telemetry/core/event/EventType.java`](../src/main/java/com/team/telemetry/core/event/EventType.java)
+**File:** [`src/main/java/com/team/telemetry/core/event/EventType.java`](..blob/src/main/java/com/team/telemetry/core/event/EventType.java)
 
 ```java
 /** Every kind of telemetry event the plugin records. */
