@@ -2,9 +2,13 @@
 
 The solution is split so that **only the `bluej` package knows about BlueJ**. Everything else is plain Java that can be unit tested without BlueJ running. Data flows one way: BlueJ callbacks become recorder calls, the recorder publishes events on a bus, a repository stores them, analyzers summarise them and exporters write the result.
 
+<img width="1472" height="217" alt="Event Flow Diagram" src="https://github.com/user-attachments/assets/01bcdd03-6750-4267-be86-f4b5c0fd1af3" />
+
 ### Class diagram of the overall solution
 
 Records (`ActivitySummary`, `CompilationSummary`, `TimelineEntry`), the BlueJ adapters and small helpers are omitted for readability; they appear in the pattern diagrams and the [API Reference](API-Reference).
+
+<img width="1266" height="1017" alt="Class Diagram" src="https://github.com/user-attachments/assets/e56f2ab4-365f-443b-b1fe-6d860a8daf59" />
 
 ## Design patterns
 
@@ -14,6 +18,7 @@ Six patterns are used (the rubric requires at least three, and Singleton is deli
 
 **Intent here:** event producers (the recorder) must not know who consumes events. Any number of subscribers can be attached to the bus; today the only one is the repository, but a live dashboard or a logger could be added without touching the producers.
 
+<img width="328" height="776" alt="Observer Design Pattern Diagram" src="https://github.com/user-attachments/assets/43f255c8-b19d-47c6-bbd4-63e2b766296f" />
 
 **Where applied:** observer interface [#13](Code-Contribution-Log#13-ihsan-contributed-this-code-added-the-event-subscriber-contract) ([`EventSubscriber` L6-10](../src/main/java/com/team/telemetry/core/bus/EventSubscriber.java)); subject registration [#14](Code-Contribution-Log#14-ihsan-contributed-this-code-added-subscriber-registration-on-the-event-bus); notification [#15](Code-Contribution-Log#15-ihsan-contributed-this-code-added-fault-isolated-event-publishing); concrete subscriber [#17](Code-Contribution-Log#17-jibril-contributed-this-code-added-thread-safe-in-memory-event-storage); wiring (`bus.subscribe(repository)`) [#109](Code-Contribution-Log#109-ihsan-contributed-this-code-added-the-telemetry-service-facade-wiring).
 
@@ -38,6 +43,7 @@ public void publish(TelemetryEvent event) {
 
 **Intent here:** every event needs a unique, increasing id and a trustworthy timestamp. Centralising creation guarantees both, and because the `Clock` is injected, tests can control time exactly.
 
+<img width="465" height="623" alt="Factory Design Pattern Diagram" src="https://github.com/user-attachments/assets/fc33e0a3-5f0c-41a6-9a7c-698d23e078d5" />
 
 **Where applied:** [#7](Code-Contribution-Log#7-gabriella-contributed-this-code-added-the-sequential-time-stamped-event-factory) (sequence and clock), [#8](Code-Contribution-Log#8-gabriella-contributed-this-code-added-the-keyvalue-shorthand-for-building-event-data) (`of` and `data`); used by `TelemetryRecorder.emit` [#35](Code-Contribution-Log#35-ihsan-contributed-this-code-added-the-recorder-entry-point-that-publishes-events-onto-the-bus).
 
@@ -63,6 +69,8 @@ public class TelemetryEventFactory {
 ### 3. Builder: `SessionMetadata.Builder` and `ReportData.Builder`
 
 **Intent here:** both objects are immutable and have many fields, several optional. Builders give readable construction without telescoping constructors.
+
+<img width="1177" height="470" alt="Builder Design Pattern Diagram" src="https://github.com/user-attachments/assets/96083f14-ca04-4979-8be7-8dd8d040e28e" />
 
 **Where applied:** [#23](Code-Contribution-Log#23-gabriella-contributed-this-code-added-the-session-metadata-builder) and [#82](Code-Contribution-Log#82-ihsan-contributed-this-code-added-the-report-data-builder); the pre-filled builder from [#25](Code-Contribution-Log#25-ihsan-contributed-this-code-added-a-pre-populated-session-metadata-builder) is completed in [#84](Code-Contribution-Log#84-jibril-contributed-this-code-added-session-metadata-assembly).
 
@@ -99,6 +107,7 @@ public static final class Builder {
 
 **Intent here:** two behaviours need to be swappable. *What counts as idle* varies by instructor, and *which output format* is produced varies by need. Each is an interface with interchangeable implementations.
 
+<img width="943" height="527" alt="Strategy Design Pattern Diagram" src="https://github.com/user-attachments/assets/81404211-7f62-4aea-87bb-c8ee9965964a" />
 
 **Where applied:** idle: [#57](Code-Contribution-Log#57-ihsan-contributed-this-code-added-the-idle-detection-strategy-contract), [#59](Code-Contribution-Log#59-ihsan-contributed-this-code-added-the-threshold-idle-rule), context [#61](Code-Contribution-Log#61-jibril-contributed-this-code-added-the-activity-analyzer-with-an-injectable-idle-strategy); export: [#86](Code-Contribution-Log#86-jibril-contributed-this-code-added-the-exporter-strategy-interface), [#87](Code-Contribution-Log#87-gabriella-contributed-this-code-added-json-file-export), [#97](Code-Contribution-Log#97-gabriella-contributed-this-code-added-pdf-file-export).
 
@@ -117,6 +126,7 @@ public boolean isIdle(Duration gap) {
 
 **Intent here:** BlueJ's listener interfaces are fixed by the Extensions API. The adapters convert those callbacks into calls on our own, BlueJ-independent `TelemetryRecorder`/`TelemetryService`, so the rest of the system never imports a BlueJ class.
 
+<img width="1188" height="472" alt="Adapter Design Pattern Diagram" src="https://github.com/user-attachments/assets/ef77d36c-5a7d-4673-a648-1def8814bc92" />
 
 **Where applied:** compile [#125](Code-Contribution-Log#125-gabriella-contributed-this-code-added-compile-event-translation); class [#126](Code-Contribution-Log#126-ihsan-contributed-this-code-added-class-adapter-setup-and-class-state-change-translation), [#127](Code-Contribution-Log#127-ihsan-contributed-this-code-added-class-rename-translation), [#128](Code-Contribution-Log#128-ihsan-contributed-this-code-added-class-removal-translation); invocation [#129](Code-Contribution-Log#129-jibril-contributed-this-code-added-method-invocation-result-translation); package [#131](Code-Contribution-Log#131-jibril-contributed-this-code-added-project-open-handling), [#132](Code-Contribution-Log#132-jibril-contributed-this-code-added-project-close-handling-and-last-package-export-trigger).
 
@@ -155,6 +165,7 @@ public void compileFailed(CompileEvent e) {
 
 **Intent here:** the pipeline has about fifteen collaborating objects. The facade builds and connects them once and exposes a handful of methods to the BlueJ layer.
 
+<img width="1075" height="677" alt="Facade Design Pattern Diagram" src="https://github.com/user-attachments/assets/b9589308-88be-44d0-a791-72c1d9c8ad6b" />
 
 **Where applied:** wiring [#109](Code-Contribution-Log#109-ihsan-contributed-this-code-added-the-telemetry-service-facade-wiring), one-call export [#112](Code-Contribution-Log#112-ihsan-contributed-this-code-added-combined-json-and-pdf-export); used by [#139](Code-Contribution-Log#139-ihsan-contributed-this-code-added-extension-startup-configuration-and-service-creation).
 
